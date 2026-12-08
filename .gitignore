@@ -1,0 +1,14 @@
+# Microchip Studio build outputs & user files
+Debug/
+Release/
+*.aps
+*.awaproj
+*.componentinfo.xml
+*.atsuo
+*.user
+
+# Proteus temporary & backup files
+*.BAK
+*.DBK
+*.SIM
+Backup of *
